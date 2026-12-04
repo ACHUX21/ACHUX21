@@ -1,40 +1,28 @@
 <picture>
-  <source media="(max-width: 600px)" srcset="./press/afterimage-mobile.jpg">
-  <img src="./press/afterimage.jpg" width="100%" alt="Afterimage by ACHUX21. A face etched in one crimson spiral. Four groups of cuts run along the lower right margin.">
+  <source media="(max-width: 600px)" srcset="./artwork/signal-narrow.jpg">
+  <img src="./artwork/signal.jpg" width="100%" alt="ACHUX21. Achraf’s crimson-lit anime avatar looks out through a break in the scan lines. Dalian, China.">
 </picture>
 
-*Look along the lower right edge. There’s a word in the print. Keep the first eight cuts in mind.*
+I’m Achraf, a Moroccan cybersecurity student in Dalian. I split my time between web bug bounties, CTF practice, and building AI agent harnesses. The two harness designs in my notebook right now both started with a question about memory.
 
-I’m Achraf, a Moroccan cybersecurity student in Dalian. I play CTFs and build tools for offensive security research. My current research is on autonomous AI harnesses. I’m interested in the moment one agent’s context window closes and a second agent inherits its notes. Can it still find the evidence behind a claim?
+## Two studies in memory
 
-## The carbon copy
+<img src="./artwork/memory.svg" width="100%" alt="Record and recall. Two independent readings converge for review. One skill reappears in two differently shaped challenges.">
 
-Here’s a paper test for an agent harness. You’re the second reader. The first reader left you this copy of the margin. The last cut fell outside the crop.
+### Autonomous Security Research Harness
 
-<img src="./press/carbon-copy.svg" width="100%" alt="Seven cuts, short tall short short tall short short. The eighth is missing.">
+I’m exploring a shared notebook for security research agents. Two reviewers can read the same experiment and disagree. I want the record to preserve the run conditions, the evidence, and both readings when the session becomes a few lines of long-term memory.
 
-A tall cut is a one. A short cut is a zero. Your notebook says `0100100?`. **Would you sign off on a letter?**
+### CTF Learning Harness
 
-<details>
-<summary>Compare your reading with the original</summary>
+A solve can hide the most interesting part of a practice session. If a hint got me past the hard step, can I recognize that step in a different challenge a week later? I’m exploring how to choose the next exercise from the skills I used, the hints I needed, and what I can still do on my own.
 
-Both <code>H</code> and <code>I</code> fit the copy. On the cover the eighth cut is tall, which gives <code>01001001</code>, an <code>I</code>. Read the other three groups and you get <em>IRIS</em>, the point where the spiral begins.
+## From the public notebook
 
-I want a harness to preserve that question mark across a handoff. If a worker can reopen the original, its note should point to the cut that settled the question. If all it has is the copy, both letters belong in its answer.
-
-You can replay the reading with <code>python3 press/read_margin.py</code>. The reader measures two rows of pixels in the finished JPEG and prints the file’s hash alongside the four bytes. [Inspect the reader](./press/read_margin.py)
-
-</details>
-
-## A change of medium
-
-[![BASIT case notes. One red line passes from a packet trace through an archive into an image.](./press/basit.svg)](https://blog.achux.xyz/posts/1337-local-ctf-basit/)
-
-**BASIT** began for me in a packet capture and ended inside an image, with an encrypted archive in between. The bit I want to remember from a CTF like this is what made me put one tool down and open the next. [Read the BASIT case](https://blog.achux.xyz/posts/1337-local-ctf-basit/) · [Open the CTF notebook](https://github.com/ACHUX21/Writeups)
-
-**regreSSHion** leaves me with a different sort of margin note. My OpenSSH checker can read the release a server advertises. A distribution can backport a fix and keep the upstream version number. To settle that question I’d want the package revision and the distribution’s patch record. [Read the checker](https://github.com/ACHUX21/checker-CVE-2024-6387)
+- **[CTF field notes](https://blog.achux.xyz)** — In BASIT, a 1337 Local CTF challenge, a packet capture led me to an encrypted archive, then into an image. One of my favorite reasons to write up a challenge is to remember what made me switch tools.
+- **[OpenSSH version checker](https://github.com/ACHUX21/checker-CVE-2024-6387)** — A small Python project about regreSSHion. A server banner gives me a lead. To judge a distribution package, I also want its revision and patch record.
+- **[CTF writeups](https://github.com/ACHUX21/Writeups)** — My shelf of competition notes and boxes, including Hack The Box, TryHackMe, and Root-Me.
 
 ---
 
-*At the terminal* · [A small UNIX shell in C](https://github.com/ACHUX21/simple_shell) · [My particular shade of Hyper purple](https://github.com/ACHUX21/Hyper-dotfile)<br>
-*At the press* · [How the portrait gets its spiral](./press/)
+My Linux setup has been a project of its own. I keep a [small UNIX shell in C](https://github.com/ACHUX21/simple_shell) and [my particular shade of Hyper purple](https://github.com/ACHUX21/Hyper-dotfile) here. The other tabs are usually music, anime, or JDM cars.
