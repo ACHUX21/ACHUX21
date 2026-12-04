@@ -5,7 +5,3 @@
 *Pick a panel. The monitor opens my shell in C, the notebook holds my CTF writeups, and the window leads to my blog.*
 
 I’m Achraf, a Moroccan cybersecurity student. I hunt web bugs and build agent harnesses. In the BASIT challenge I followed a packet capture into an encrypted archive and ended up looking inside an image. I keep notes for the moment I come back six months later and wonder how I knew to look there.
-
-**Still on my desk**
-
-I’m working through a similar question about agent memory. When a session gets reduced to a paragraph, does the next agent inherit enough to check the conclusion for itself?
