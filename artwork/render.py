@@ -27,13 +27,11 @@ def wordmark():
 
 
 def render(narrow, directory):
-    width, height = (720, 640) if narrow else (1440, 470)
+    width, height = (720, 440) if narrow else (1440, 396)
     # Place both eyes above the title in the tall crop. The wide crop places
     # the line of sight across the page, with the title on the opposite side.
-    px, py, pw = (-5, -112, 760) if narrow else (528, -198, 1060)
-    tx, ty, scale = (37, 349, 1.65) if narrow else (47, 135, 1.94)
-    # The lower-case signature is quiet enough to leave the handle dominant.
-    label = "FIELD NOTES" if narrow else "SECURITY RESEARCH  /  FIELD NOTES"
+    px, py, pw = (-5, -103, 760) if narrow else (528, -174, 1060)
+    tx, ty, scale = (34, 240, 1.55) if narrow else (47, 92, 1.88)
     source = b64encode((HERE / 'portrait.jpg').read_bytes()).decode()
     ph = pw * 1080 / 1520
     # Two narrow time-shifted bands at the edge of the visible signal.
@@ -59,12 +57,7 @@ def render(narrow, directory):
       <g clip-path="url(#slip)"><use xlink:href="#frame" transform="translate(19)"/></g>
       <rect width="100%" height="100%" fill="url(#scan)" opacity=".42"/>
       <rect width="100%" height="100%" fill="url(#shade)"/>
-      <path d="M0 {ty-13}H{tx-12}" stroke="#a73c51" stroke-width="3"/>
-      <text x="{tx}" y="{ty-22}" fill="#d6c8c8" font-family="monospace" font-size="{21 if narrow else 20}" letter-spacing="3">{label}</text>
       <g transform="translate({tx+9} {ty}) skewX(-4) scale({scale} {scale*1.13})">{wordmark()}</g>
-      <path d="M{tx} {height-72}H{width-tx}" stroke="#915461"/>
-      <text x="{tx}" y="{height-29}" fill="#e6e5e7" font-family="Liberation Serif,serif" font-style="italic" font-size="34">Achraf</text>
-      <text x="{width-tx}" y="{height-29}" fill="#c8b9bb" font-family="monospace" font-size="20" text-anchor="end" letter-spacing="2">DALIAN, CN</text>
     </svg>'''
     proof = directory / 'frame.png'
     run(['rsvg-convert', '-o', str(proof)], input=plate.encode(), check=True)
