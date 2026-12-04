@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="135" viewBox="0 0 800 135">
+<title>BASIT, from a packet capture through an archive to an image</title>
+<defs>
+  <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+    <path d="M-1 1l2-2m-1 7 6-6m-1 7 2-2" stroke="#b5849b" stroke-width="1"/>
+  </pattern>
+</defs>
+<rect width="800" height="135" fill="#241923"/>
+<g stroke="#a77b92" fill="none"><path d="M266 12v110m272-110v110" stroke-dasharray="2 5"/></g>
+<!-- The red thread changes form at each change of medium. -->
+<g fill="none" stroke="#ef6677" stroke-width="2">
+  <path d="M0 56h48v-6h14v6h9v-19h22v19h19v-32h17v32h8v-11h19v11h18v-25h26v25h35v-4h19v4h77"/>
+  <path d="M331 56l70 17 65-17h132"/>
+  <path d="M598 56q52-54 103 0-52 54-103 0Zm103 0h99"/>
+</g>
+<g stroke="#e9d4cd" fill="none" stroke-width="1.5">
+  <path d="m332 44 64-19 70 19-65 18Zm0 0v22l69 18 65-18V44m-65 18v22"/>
+  <path d="m350 39 70 19 15-4-70-19Z" fill="url(#hatch)"/>
+  <rect x="593" y="22" width="115" height="69" stroke="#9f748b"/>
+  <circle cx="650" cy="56" r="16" fill="url(#hatch)"/><circle cx="650" cy="56" r="6" fill="#ead6cd"/>
+</g>
+<g fill="#f3e2d8" font-family="Georgia,serif" font-style="italic" font-size="27" text-anchor="middle">
+  <text x="133" y="117">the capture</text><text x="400" y="117">the archive</text><text x="666" y="117">the image</text>
+</g>
+</svg>
